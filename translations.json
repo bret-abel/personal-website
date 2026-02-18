@@ -1,0 +1,39 @@
+{
+  "en": {
+    "welcome-message": "Welcome to SteakSpace",
+    "manifesto-header": "Manifesto",
+    "manifesto-text-1": "Hi, I'm miss steak (28, he/they). I'm a former AAA game developer, laid off and trying to cope with... all of this.\nI made this website first and foremost to make coding fun again. I fell into a YouTube rabbit hole about the indie / \"old\" web and, well, here I am. :)",
+    "theme-label": "Theme:",
+    "lang-label": "Language:",
+    "links-header": "Links",
+    "links-credits": "Credits",
+    "links-projects": "Projects",
+    "links-blog" : "Blog",
+    "links-webring": "Webring"
+  },
+  "ja": {
+    "welcome-message": "BretSpace<br>へようこそ",
+    "manifesto-header": "マニフェスト",
+    "manifesto-text-1": "こんにちは、僕はブレット（28歳、he/they）。元AAAゲーム開発者で、リストラされて……この状況にどう向き合っていいのか、まだ模索中なんだ。このウェブサイトを作った一番の理由は、もう一度コーディングを楽しみたいから。「インディーウェブ」についてYouTubeの奥深くにハマって、まあ、こうしてここにいるわけだ。正直なところ、ここ数年で一番JavaScriptを書いたかも。技術スキルをクリエイティブに活かせるって、気持ちいいよ。ここではどんなコンテンツを投稿するかまだ決めてないけど、たぶんエッセイとか趣味関連のものになるんじゃないかな。よろしくね～　^ー^",
+    "theme-label": "テーマ:",
+    "lang-label": "言語:",
+    "links-header": "リンク",
+    "links-credits": "クレジット",
+    "links-projects": "プロジェクト",
+    "links-blog" : "ブログ",
+    "links-webring": "ウェブリング"
+    
+  },
+  "fr": {
+    "welcome-message": "Bienvenue sur BretSpace",
+    "manifesto-header": "Manifeste",
+    "manifesto-text-1": "Salut, je m'appelle miss steak (28 ans, il/ils). Je suis un ancien développeur de jeux AAA, licencié et j'essaie de faire face à... tout ça.\nJ'ai créé ce site web avant tout pour rendre le codage amusant à nouveau. Je suis tombé dans un terrier de lapin YouTube sur le web « indie/ancien » et, eh bien, me voici. :)",
+    "theme-label": "Thème:",
+    "lang-label": "Langue:",
+    "links-header": "Liens",
+    "links-credits": "Crédits",
+    "links-projects": "Projets",
+    "links-blog" : "Blog",
+    "links-webring": "Webring"
+  }
+}

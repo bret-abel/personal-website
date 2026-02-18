@@ -1,0 +1,108 @@
+/* Light theme overrides */
+
+/* Color variables for light theme */
+:root {
+    --bg-primary: #ffe7d6;
+    --bg-secondary: #dff7e6;
+    --text-primary: #333333;
+    --text-secondary: #00FF00;
+    --border-primary: #fff4cc;
+    --border-secondary: #004400;
+    --accent: #fff4cc;
+    --shadow-color: #fff4cc;
+    --card-bg: #ffffff;
+    --gradient-1: #ffdbe6;
+    --gradient-2: #e9d5ff;
+    --gradient-3: #d7f0ff;
+}
+
+/* Example utility for cards */
+.card {
+    background: #ffffff;
+    color: #333333;
+}
+
+/* Soft gradient using palette */
+.gradient-pastel {
+    background: linear-gradient(135deg, #ffdbe6, #e9d5ff 45%, #d7f0ff 100%);
+    color: #333333;
+}
+
+body{
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    border: 5px solid var(--border-primary);
+    font-family: 'dotgothic16', monospace, sans-serif;
+}
+
+h1,h2,h3,h4,h5,h6{
+    color: var(--text-primary);
+    text-shadow: 3px 3px 1px var(--shadow-color);
+    font-family: 'dotgothic16', monospace, sans-serif;
+}
+
+.special-title {
+    color: var(--text-primary);
+    text-shadow: 4px 4px 4px var(--bg-secondary);
+}
+
+p,
+li{
+    background: var(--gradient-1);
+    color: var(--text-primary);
+    border: 4px solid var(--border-primary);
+}
+
+#top-bar {
+    background: var(--gradient-2);
+    border: 3px solid var(--border-primary);
+}
+
+#top-bar label {
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+#theme-toggle {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 2px solid var(--border-primary);
+}
+
+#theme-toggle:hover {
+    background: var(--accent);
+}
+
+#theme-select {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 2px solid var(--border-primary);
+}
+
+#theme-select option {
+    background: var(--card-bg);
+    color: var(--text-primary);
+}
+
+#lang-select {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 2px solid var(--border-primary);
+}
+
+#lang-select option {
+    background: var(--card-bg);
+    color: var(--text-primary);
+}
+
+/* Japanese language font override - only for generic text elements */
+body[data-lang="ja"],
+body[data-lang="ja"] p,
+body[data-lang="ja"] li,
+body[data-lang="ja"] label,
+body[data-lang="ja"] #theme-toggle,
+body[data-lang="ja"] #lang-select,
+body[data-lang="ja"] footer {
+    font-family: 'DotGothic16', monospace, sans-serif !important;
+}

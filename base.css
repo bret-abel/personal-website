@@ -1,0 +1,223 @@
+/* Dark theme - default */
+
+/* Color variables for dark theme */
+:root {
+    --bg-primary: #000000;
+    --bg-secondary: #001100;
+    --text-primary: #00FF00;
+    --text-secondary: #333333;
+    --border-primary: #004400;
+    --border-secondary: #fff4cc;
+    --accent: #004400;
+    --shadow-color: #000000;
+    --card-bg: #000000;
+    --gradient-1: #000000;
+    --gradient-2: #001100;
+    --gradient-3: #004400;
+}
+
+/* dotgothic16-regular - japanese, latin, latin-ext */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'DotGothic16';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/dotgothic16/dotgothic16-v21-japanese_latin_latin-ext-regular.woff2') format('woff2'), /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+       url('../fonts/dotgothic16/dotgothic16-v21-japanese_latin_latin-ext-regular.ttf') format('truetype'); /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
+}
+
+
+/* bytesized-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Bytesized';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/bytesized/bytesized-v1-latin-regular.woff2') format('woff2'), /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+       url('../fonts/bytesized/bytesized-v1-latin-regular.ttf') format('truetype'); /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
+}
+
+/* stalinist-one - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Stalinist One';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/stalinist-one/stalinist-one-v58-latin-regular.woff2') format('woff2'), /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+       url('../fonts/stalinist-one/stalinist-one-v58-latin-regular.ttf') format('truetype'); /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
+}
+
+/* press-start-2p - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'press start 2p';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/press-start-2p/press-start-2p-v16-latin-regular.woff2') format('woff2'), /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+       url('../fonts/press-start-2p/press-start-2p-v16-latin-regular.ttf') format('truetype'); /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
+}
+
+/* wdxl-lubrifont-jp-n-regular - japanese */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'WDXL Lubrifont JP N';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/lubrifont/wdxl-lubrifont-jp-n-v2-japanese-regular.woff2') format('woff2'), /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+       url('../fonts/lubrifont/wdxl-lubrifont-jp-n-v2-japanese-regular.ttf') format('truetype'); /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
+}
+
+/* Soft gradient using palette */
+.gradient-pastel {
+    background: linear-gradient(135deg, var(--gradient-1), var(--gradient-2) 45%, var(--gradient-3) 100%);
+    color: var(--text-primary);
+}
+
+/* Page defaults */
+html,body{height:100%;}
+body{
+    margin:1rem;
+    padding: 1rem;
+    font-family: 'DotGothic16', monospace, sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1,h2,h3,h4,h5,h6{
+    color: var(--text-primary);
+    margin: 0.5rem;
+    margin-top: 0;
+    padding: 1rem 0;
+    text-align: center;
+    letter-spacing: normal;
+    font-size: 2.5rem;
+    font-family: 'Stalinist One', 'DotGothic16', monospace, sans-serif;
+}
+
+h3 {
+    font-size: 2.5rem;
+}
+
+h4, h5, h6 {
+    font-family: 'press start 2p', 'bytesized', 'DotGothic16', monospace, sans-serif;
+    font-size: 2rem;
+    margin-bottom: 0.1rem;
+    text-align: left;
+}
+
+h5 {
+    font-size: 1.5rem;
+}
+
+h6 {
+    font-size: 1.1rem;
+}
+
+a {
+    color: var(--text-primary);
+    text-decoration: underline;
+}
+
+a:visited {
+    color: var(--text-secondary);
+}
+
+p,
+li{
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    padding: 0rem;
+    margin: 1rem;
+    margin-top: 0;
+    line-height: 1.2rem;
+    letter-spacing: normal;
+    font-size: 1rem;
+}
+
+select {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 2px solid var(--border-primary);
+    padding: 0px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    margin-left: 0;
+}
+
+select option {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.special-title {
+    --scale: 1;
+    transform: skew(-20deg, -5deg) translate(5px, -15px) scale(var(--scale));
+    color: var(--text-primary);
+    display: inline-block;
+    padding-top: 0.5rem;
+    padding-bottom: 0px;
+    font-family: 'Stalinist One', 'DotGothic16', monospace, sans-serif;
+    font-size: 1.5em;
+}
+
+.column-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.column {
+    padding: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.column.left {
+    flex: 4;
+}
+
+.column.right {
+    flex: 1;
+    text-align: right;
+}
+.column.right h6 {
+    text-align: right;
+    padding-bottom: 0;
+}
+
+.column label {
+    display: block;
+    margin: 0.25rem 0 0 0;
+}
+
+.column select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* blocks to go in columns */
+.card {
+    background: var(--card-bg);
+    color: var(--text-primary);
+    padding: 0.5rem;
+    border: 4px solid var(--border-primary);
+    overflow-wrap: break-word
+}
+
+/* Japanese language font override - only for generic text elements */
+body[data-lang="ja"],
+body[data-lang="ja"] p,
+body[data-lang="ja"] li,
+body[data-lang="ja"] label,
+body[data-lang="ja"] #theme-toggle,
+body[data-lang="ja"] #lang-select,
+body[data-lang="ja"] footer {
+    font-family: 'DotGothic16', monospace, sans-serif !important;
+}

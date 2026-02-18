@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BretSpace</title>
+    <meta name="author" content="Bret">
+    <meta name="description" content="A personal website" charset="utf-8">
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="light.css" id="theme-stylesheet">
+    <script src="main.js" defer></script>
+</head>
+<system.webServer>
+    <staticContent>
+        <mimeMap fileExtension=".woff2" mimeType="application/x-font-woff2">
+    </staticContent>
+</system.webServer>
+<body class="crt">
+        <!-- <a href="https://neocities.org/" target="_blank" rel="noopener">Neocities</a> -->
+    <header>
+        <!--make sure to update the elementMap in main.js when making edits-->
+        <h1 id="welcome-message">
+            Welcome to <span class="special-title">BretSpace</span>
+        </h1>
+    </header>
+    <main>
+    <div class="column-container">
+        <div class="column left">
+            <div class="card">
+                <h3 id="manifesto-header">Manifesto</h3>
+                <p id="manifesto-text-1">
+                    Hi, I'm Bret (28, he/they). I'm a former AAA game developer, laid off and trying to cope with... all of this.
+                    I made this website first and foremost to make coding fun again. I fell into a YouTube rabbit hole about the indie / "old" web and, well, here I am. :)
+                    Truth be told, this is the most JavaScript I've written in years. It feels good to put my tech skills to use creatively.
+                    I'm not sure what sort of content I'll be posting here yet; it'll probably be essays and hobby-related things.
+                </p>
+            </div>
+        </div>
+        <div class="column right">
+            <div class = "card">
+                <label for="theme-select" id="theme-label">Theme:</label>
+                <select id="theme-select">
+                    <option value="dark">Dark</option>
+                    <option value="light">Light</option>
+                </select>
+                <label for="lang-select" id="lang-label">Language:</label>
+                <select id="lang-select">
+                    <option value="en">EN (USA)</option>
+                    <option value="ja">日本語</option>
+                    <option value="fr">FR (France)</option>
+                </select>
+            </div>
+            <div class = "card">
+                <h6 id="links-header">Links</h6>
+                <p>
+                    <a href="credits.html" id="links-credits">Credits</a><br>
+                    <a href="projects.html" id="links-projects">Projects</a><br>
+                    <a href="blog.html" id="links-blog">Blog</a><br>
+                    <a href="webring.html" id="links-webring">Webring</a><br>
+                </p>
+            </div>
+        </div>
+    </div>
+    </main>
+    <footer>
+        <p>&copy; 2026</p>
+    </footer>
+</body>
+</html>
